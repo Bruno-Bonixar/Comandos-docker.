@@ -4,7 +4,7 @@
   
 ## **Este é um mini-dicionário com 10 comandos do Docker, utilizando linguagem Markdown**
 
-Com este dicionário, você irá conhecer alguns dos comandos mais usados para lidar com processos, gerenciamento de usuários e entender melhor o funcionamento do sistema. Se você já tem experiência na área ou está apenas começando, aprender e lembrar esses comandos irá fazer uma grande diferença. Eles ajudam a gerenciar containers com mais eficiência, para gerenciar máquinas e resolver problemas com mais facilidade.
+Com este dicionário, você irá conhecer alguns dos comandos mais usados para lidar com processos, gerenciamento de containers e entender melhor o funcionamento do sistema. Se você já tem experiência na área ou está apenas começando, aprender e lembrar esses comandos irá fazer uma grande diferença. Eles ajudam a gerenciar containers com mais eficiência, para gerenciar máquinas e resolver problemas com mais facilidade.
 
   
 ## **Comandos básicos do Docker**  
