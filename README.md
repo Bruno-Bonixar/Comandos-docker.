@@ -7,25 +7,20 @@
 Com este dicionário, você irá conhecer alguns dos comandos mais usados para lidar com processos, gerenciamento de usuários e entender melhor o funcionamento do sistema. Se você já tem experiência na área ou está apenas começando, aprender e lembrar esses comandos irá fazer uma grande diferença. Eles ajudam a gerenciar containers com mais eficiência, para gerenciar máquinas e resolver problemas com mais facilidade.
 
   
-## **Navegação em arquivos e pastas**  
-| Comando | Função                                  | Alguns exemplos na prática                                                   |
-|:-------:|:----------------------------------------|:-----------------------------------------------------------------------------|
-| **ls**  | Lista o conteúdo de um diretório        | Listar, verificar tamanho e dados técnicos de um arquivo                     |
-| **pwd** | Mostra o caminho do diretório atual     | Referência p/ caminho de diretório, localização nas pastas                   |
-| **cd**  | Troca de diretório                      | Voltar ou mudar p/ um diretório específico                                   |
-| **find**| Encontra um arquivo no diretório atual  | Localização de arquivos com uma característica específica (tamanho,tipo, etc |
+## **Comandos básicos do Docker**  
+| Comando | Função                                  |
+|:-------:|:----------------------------------------|
+| **docker --version**  | Mostra a versão do Docker instalada       |
+| **docker ps** | Lista os containers em execução     |
+| **docker ps -a**  | Lista todos os containers                      |
+| **docker pull ubuntu**| Baixa a iso do Ubuntu  |
+| **docker run ubuntu**| Executa o container com o ubuntu  |
+| **docker run -it ubuntu bash**| Abre o terminal do container  |
+| **docker stop ID_DO_CONTAINER**| Para um container  |
+| **docker start ID_DO_CONTAINER**| Inicia um container parado  |
+| **docker rm ID_DO_CONTAINER**| Remove/Deleta um container parado  |
+| **docker images**| Lista as imagens instaladas  |
 
 
 ## **Conclusão**
-Dominar os comandos básicos do Linux é essencial para a utilização e gerenciamento do sistema, melhorando a experiência do usuário. Este dicionário irá ajudar na utilização do sistema operacional, aumentando a eficácia e diminuindo o tempo gasto na resolução de problemas como um profissional de TI. Com a prática, esses comandos começam a ser utilizados de forma natural, sem precisar ficar checando um comando para cada problema encontrado. A prática leva à perfeição!
-
-</div>
-
-<div align="center">
-
-### Você chegou ao fim!</p>
-  
-<img width="198" height="100" alt="club-penguin" src="https://github.com/user-attachments/assets/9ff0da37-d806-4f40-a38a-a32abe6ab9d7" />
-
-🤓 Este mini-dicionário foi criado com base no livro [Guia Foca Linux](https://guiafoca.org/)
-</div>
+Estes comandos básicos ajudam na hora de aprender a usar o Docker, como eles são essenciais para a utilização do Docker, mesmo o usuário sendo experiente ou novato no assunto, ter uma lista de comandos pode ajudar na hora de realizar tarefas.
